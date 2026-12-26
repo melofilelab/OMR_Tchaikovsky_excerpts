@@ -40,6 +40,7 @@ flex: 0 1 auto;
   height: auto;      /* Maintains the original aspect ratio */
   display: block; 
   margin: 0 auto;/* Removes extra bottom whitespace common with inline images */
+  max-height: 350px; 
 }
 
 .column {
