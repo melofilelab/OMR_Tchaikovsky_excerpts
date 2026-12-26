@@ -45,7 +45,6 @@ flex: 0 1 auto;
 .flex-container3 {
   display: flex;
   gap: 20px; /* Adds space between the two columns */
-  max-height: 800px; 
   
 }
 
