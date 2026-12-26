@@ -1,0 +1,81 @@
+.flex-container {
+  display: flex;
+  gap: 16px; /* Adds spacing between columns */
+  padding: 16px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #0056ac;
+}
+
+.flex-item {
+  flex: 1; /* Distributes remaining width equally across all 5 items */
+  padding: 12px;
+  border: 1px solid #888;
+  border-radius: 12px; 
+  background-color: #fffff0;
+}
+
+.flex-container2 {
+  display: flex;
+  gap: 20px; /* Adds space between the two columns */
+}
+
+.flex-item2 {
+flex: 1;
+ padding: 12px;
+  border: 1px solid #888;
+  border-radius: 12px; 
+  background-color: #fffff0;
+  margin-top: -400px;
+}
+
+.column {
+  flex: 1; /* Makes both columns grow equally to fill the container */
+  padding: 20px;
+  background-color: #f0f0f0;
+  min-height: 800px;
+}
+
+#app {
+  border: 1px solid lightgray;
+  min-height: 800px;
+}
+.pdf-viewer {
+  width: 100%;
+  min-height: 800px;
+  border: 0;
+}
+h2 {
+font-family: 'lucida sans';
+color: #3e2b23;
+text-align: center;
+}
+
+h1 {
+font-family: 'lucida sans';
+color: #3e2b23;
+text-align: center;
+
+}
+.header-border {
+  border: 20px solid #0056ac;
+  padding: 20px;
+background-color: #fffff0;
+border-radius: 12px; 
+}
+.a {
+color: #0056ac;
+font-family: 'lucida sans';
+}
+
+ul {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+list-style-position: inside;
+list-style: none;
+padding: 0;
+
+}
