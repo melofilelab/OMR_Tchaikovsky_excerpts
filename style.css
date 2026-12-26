@@ -32,7 +32,7 @@ flex: 1;
   margin-top: -0px;
 }
 .flex-item2 img {
-  width: 100%;       /* Forces the SVG to scale nicely to its container */
+  width: 50%;       /* Forces the SVG to scale nicely to its container */
   height: auto;      /* Maintains the original aspect ratio */
   display: block;    /* Removes extra bottom whitespace common with inline images */
 }
