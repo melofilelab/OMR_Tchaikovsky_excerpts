@@ -24,7 +24,7 @@
 }
 
 .flex-item2 {
-flex: 1;
+flex: 0 0 50%;
  padding: 12px;
   border: 1px solid #FFCB05;
   border-radius: 12px; 
@@ -68,7 +68,7 @@ border-radius: 12px;
 }
 .a {
 color: #0056ac;
-font-family: 'lucida sans';
+font-family: 'lucida sans',sans-serif;
 }
 
 ul {
