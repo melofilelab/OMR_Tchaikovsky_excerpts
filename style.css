@@ -2,16 +2,16 @@
   display: flex;
   gap: 16px; /* Adds spacing between columns */
   padding: 16px;
-  border: 2px solid #333;
+  border: 2px solid #FFCB05;
   border-radius: 12px;
   overflow: hidden;
-  background-color: #0056ac;
+  background-color: #00274C;
 }
 
 .flex-item {
   flex: 1; /* Distributes remaining width equally across all 5 items */
   padding: 12px;
-  border: 1px solid #888;
+  border: 1px solid #FFCB05;
   border-radius: 12px; 
   background-color: #fffff0;
 }
@@ -24,7 +24,7 @@
 .flex-item2 {
 flex: 1;
  padding: 12px;
-  border: 1px solid #888;
+  border: 1px solid #FFCB05;
   border-radius: 12px; 
   background-color: #fffff0;
   margin-top: -0px;
@@ -59,7 +59,7 @@ text-align: center;
 
 }
 .header-border {
-  border: 20px solid #0056ac;
+  border: 20px solid #00274C;
   padding: 20px;
 background-color: #fffff0;
 border-radius: 12px; 
