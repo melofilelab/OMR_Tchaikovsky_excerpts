@@ -24,12 +24,17 @@
 }
 
 .flex-item2 {
-flex: 0 0 50%;
+flex: 1;
  padding: 12px;
   border: 1px solid #FFCB05;
   border-radius: 12px; 
   background-color: #fffff0;
   margin-top: -0px;
+}
+.flex-item2 img {
+  width: 100%;       /* Forces the SVG to scale nicely to its container */
+  height: auto;      /* Maintains the original aspect ratio */
+  display: block;    /* Removes extra bottom whitespace common with inline images */
 }
 
 .column {
