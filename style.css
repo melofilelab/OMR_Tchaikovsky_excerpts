@@ -26,7 +26,7 @@
 }
 
 .flex-item2 {
-flex: 1;
+flex: 0 1 auto;
  padding: 12px;
   border: 1px solid #FFCB05;
   border-radius: 12px; 
@@ -36,7 +36,8 @@ flex: 1;
 .flex-item2 img {
   width: 50%;       /* Forces the SVG to scale nicely to its container */
   height: auto;      /* Maintains the original aspect ratio */
-  display: block;    /* Removes extra bottom whitespace common with inline images */
+  display: block; 
+  margin: 0 auto;/* Removes extra bottom whitespace common with inline images */
 }
 
 .column {
