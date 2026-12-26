@@ -42,6 +42,12 @@ flex: 0 1 auto;
   margin: 0 auto;/* Removes extra bottom whitespace common with inline images */
   max-height: 350px; 
 }
+.flex-container3 {
+  display: flex;
+  gap: 20px; /* Adds space between the two columns */
+  max-height: 800px; 
+  
+}
 
 .column {
   flex: 1; /* Makes both columns grow equally to fill the container */
