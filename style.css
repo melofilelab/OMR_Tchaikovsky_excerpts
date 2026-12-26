@@ -21,6 +21,8 @@
   gap: 20px; /* Adds space between the two columns */
   max-height: 400px; 
   overflow: hidden;
+  justify-content: center;
+  align-items: center;
 }
 
 .flex-item2 {
