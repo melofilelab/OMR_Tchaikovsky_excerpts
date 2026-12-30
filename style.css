@@ -12,6 +12,7 @@
 .flex-item {
   flex: 1; /* Distributes remaining width equally across all 5 items */
   padding: 12px;
+  gap: 7px;
   border: 1px solid #FFCB05;
   border-radius: 12px; 
   background-color: #fffff0;
