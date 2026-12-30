@@ -6,9 +6,7 @@
   border-radius: 6px;
   overflow: hidden;
   background-color: #fffff0;
-  outline: 4px solid #00274C; 
-  outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
-}
+  
 }
 
 .flex-item {
@@ -17,6 +15,8 @@
   border: 1px solid #FFCB05;
   border-radius: 12px; 
   background-color: #fffff0;
+  outline: 4px solid #00274C; 
+  outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
 }
 
 .flex-container2 {
@@ -82,8 +82,8 @@ text-align: center;
 
 }
 .header-border {
-  border: 8px solid #FFCB05;
-  padding: 2px;
+  border: 2px solid #FFCB05;
+  padding: 4px;
 background-color: #fffff0;
 border-radius: 20px; 
   outline: 4px solid #00274C; 
