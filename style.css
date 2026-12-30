@@ -1,16 +1,13 @@
 .flex-container {
   display: flex;
-  gap: 16px; /* Adds spacing between columns */
+  flex-direction: column;
+  gap: 1rem;
   padding: 16px;
   border: 2px solid #FFCB05;
   border-radius: 6px;
-  overflow: hidden;
   background-color: #fffff0;
-   display: flex;
-  flex-direction: column; /* Stacked on mobile by default */
-  gap: 1rem;
-  
 }
+
 @media (min-width: 768px) {
   .flex-container {
     flex-direction: row;
@@ -18,14 +15,13 @@
 }
 
 .flex-item {
-  flex: 1; /* Distributes remaining width equally across all 5 items */
+  flex: 1;
   padding: 12px;
-  gap: 20px;
   border: 1px solid #FFCB05;
-  border-radius: 12px; 
+  border-radius: 12px;
   background-color: #fffff0;
-  outline: 4px solid #00274C; 
-  outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
+  outline: 4px solid #00274C;
+  outline-offset: 4px;
 }
 
 .flex-container2 {
