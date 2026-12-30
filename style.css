@@ -6,7 +6,15 @@
   border-radius: 6px;
   overflow: hidden;
   background-color: #fffff0;
+   display: flex;
+  flex-direction: column; /* Stacked on mobile by default */
+  gap: 1rem;
   
+}
+@media (min-width: 768px) {
+  .flex-container {
+    flex-direction: row;
+  }
 }
 
 .flex-item {
@@ -28,6 +36,9 @@
   justify-content: center;
   align-items: center;
   width: 100%;
+   display: flex;
+  flex-direction: column; /* Stacked on mobile by default */
+  gap: 1rem;
 }
 
 .flex-item2 {
