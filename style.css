@@ -3,7 +3,7 @@
   gap: 16px; /* Adds spacing between columns */
   padding: 16px;
   border: 2px solid #FFCB05;
-  border-radius: 12px;
+  border-radius: 6px;
   overflow: hidden;
   background-color: #00274C;
 }
