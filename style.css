@@ -5,7 +5,7 @@
   border: 2px solid #FFCB05;
   border-radius: 6px;
   overflow: hidden;
-  background-color: #00274C;
+  background-color: #fffff0;
 }
 
 .flex-item {
@@ -77,10 +77,10 @@ text-align: center;
 
 }
 .header-border {
-  border: 12px solid #00274C;
+  border: 8px solid #00274C;
   padding: 20px;
 background-color: #fffff0;
-border-radius: 12px; 
+border-radius: 20px; 
 }
 .a {
 color: #0056ac;
