@@ -6,6 +6,9 @@
   border-radius: 6px;
   overflow: hidden;
   background-color: #fffff0;
+  outline: 4px solid #00274C; 
+  outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
+}
 }
 
 .flex-item {
@@ -34,6 +37,8 @@ flex: 0 1 auto;
   background-color: #fffff0;
   margin-top: -0px;
   width: 100%;
+  outline: 4px solid #00274C; 
+  outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
 }
 .flex-item2 img {
   width: 100%;       /* Forces the SVG to scale nicely to its container */
@@ -81,6 +86,8 @@ text-align: center;
   padding: 20px;
 background-color: #fffff0;
 border-radius: 20px; 
+  outline: 4px solid #00274C; 
+  outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
 }
 .a {
 color: #0056ac;
