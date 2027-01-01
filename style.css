@@ -77,9 +77,14 @@
 }
 .flex-container3 {
   display: flex;
+  flex-direction: column;
   gap: 20px; /* Adds space between the two columns */
   
 }
+@media (min-width: 768px) {
+  .flex-container3 {
+    flex-direction: row;
+  }
 
 .column {
   flex: 1; /* Makes both columns grow equally to fill the container */
