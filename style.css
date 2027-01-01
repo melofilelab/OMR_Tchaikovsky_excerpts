@@ -27,7 +27,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
+  align-items: stretch; /* Makes items match height when side-by-side */
   gap: 32px;
   width: 100%;
 }
@@ -40,15 +40,14 @@
 }
 
 .flex-item2 {
-flex: 0 1 auto;
- padding: 12px;
+  flex: 1; /* Forces both items to take up equal 50% width */
+  padding: 12px;
   border: 1px solid #FFCB05;
-  border-radius: 12px; 
+  border-radius: 12px;
   background-color: #fffff0;
-  margin-top: -0px;
-  width: 100%;
-  outline: 4px solid #00274C; 
-  outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
+  margin-top: 0;
+  outline: 4px solid #00274C;
+  outline-offset: 4px;
   gap: 16px;
 }
 .flex-item2 img {
