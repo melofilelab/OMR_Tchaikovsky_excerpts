@@ -40,9 +40,9 @@
 }
 
 .flex-item2 {
-  flex: 1; /* Allows items to share space evenly */
-  min-width: 0; /* Lets the flex item shrink below the SVG's natural width */
-  min-height: 0; /* Lets the flex item respect the parent's max-height: 400px */
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -53,7 +53,12 @@
   background-color: #fffff0;
   outline: 4px solid #00274C;
   outline-offset: 4px;
-  gap: 16px;
+  gap: 4px; /* Reduced from 16px to tighten space */
+}
+
+/* Remove default browser margins on the heading */
+.flex-item2 h2 {
+  margin: 0; 
 }
 .flex-item2 img,
 .flex-item2 svg {
