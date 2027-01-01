@@ -95,11 +95,13 @@ text-align: center;
 .header-border {
   border: 2px solid #FFCB05;
   padding: 4px;
-background-color: #fffff0;
-border-radius: 20px; 
-  outline: 4px solid #00274C; 
-  outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
-}
+  background-color: #fffff0;
+  border-radius: 20px;
+  outline: 4px solid #00274C;
+  outline-offset: 4px;
+  
+  /* Add margin to prevent the 8px outline/offset from overlapping neighbors */
+  margin: 8px 8px 24px 8px; 
 .a {
 color: #0056ac;
 font-family: 'lucida sans',sans-serif;
