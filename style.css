@@ -63,10 +63,12 @@
 .flex-item2 img,
 .flex-item2 svg {
   width: 100%;
-  height: auto;
-  max-height: 350px;
+  height: 100%;        /* Lets it scale down to fit available height */
+  max-height: 350px;   /* Keeps it within container bounds */
+  min-height: 0;       /* Crucial: allows flex child to shrink below content size */
+  flex: 1;             /* Takes up remaining space below the h2 */
   display: block;
-  object-fit: contain; /* Keeps aspect ratio intact without cropping */
+  object-fit: contain; /* Works for <img> tags */
 }
 .flex-container3 {
   display: flex;
@@ -117,6 +119,7 @@ p {
   
   /* Add margin to prevent the 8px outline/offset from overlapping neighbors */
   margin: 8px 8px 24px 8px; 
+}
 .a {
 color: #0056ac;
 font-family: 'lucida sans',sans-serif;
