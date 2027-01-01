@@ -33,7 +33,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: stretch;
-  gap: 32px;
+  gap: 24px;
   margin: 0 8px 24px 8px; /* Matches header's 8px left/right margin (removed width: 100%) */
 }
 
