@@ -85,6 +85,7 @@
   .flex-container3 {
     flex-direction: row;
   }
+}
 
 .column {
   flex: 1; /* Makes both columns grow equally to fill the container */
