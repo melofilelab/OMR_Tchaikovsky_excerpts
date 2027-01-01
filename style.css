@@ -3,8 +3,6 @@
   flex-direction: column;
   gap: 1rem;
   padding: 16px;
-  border: 2px solid #FFCB05;
-  border-radius: 6px;
   background-color: #fffff0;
 }
 
@@ -22,6 +20,7 @@
   background-color: #fffff0;
   outline: 4px solid #00274C;
   outline-offset: 4px;
+  gap: 16px;
 }
 
 .flex-container2 {
@@ -67,7 +66,7 @@ flex: 0 1 auto;
 .column {
   flex: 1; /* Makes both columns grow equally to fill the container */
   padding: 20px;
-  background-color: #f0f0f0;
+  background-color: #00274C;
   min-height: 800px;
 }
 
