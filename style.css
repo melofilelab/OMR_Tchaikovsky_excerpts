@@ -87,7 +87,7 @@
   }
 }
 
-.column {
+.flex-item3 {
   flex: 1; /* Makes both columns grow equally to fill the container */
   padding: 20px;
   background-color: #f0f0f0;
