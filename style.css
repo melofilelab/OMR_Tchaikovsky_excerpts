@@ -28,7 +28,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 1rem;
+  gap: 16px;
   width: 100%;
 }
 
@@ -49,6 +49,7 @@ flex: 0 1 auto;
   width: 100%;
   outline: 4px solid #00274C; 
   outline-offset: 4px; /* Change to a positive value (e.g., 4px) to add a gap */
+  gap: 16px;
 }
 .flex-item2 img {
   width: 100%;       /* Forces the SVG to scale nicely to its container */
