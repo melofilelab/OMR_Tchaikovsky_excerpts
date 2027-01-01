@@ -40,22 +40,28 @@
 }
 
 .flex-item2 {
-  flex: 1; /* Forces both items to take up equal 50% width */
+  flex: 1; /* Allows items to share space evenly */
+  min-width: 0; /* Lets the flex item shrink below the SVG's natural width */
+  min-height: 0; /* Lets the flex item respect the parent's max-height: 400px */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   padding: 12px;
   border: 1px solid #FFCB05;
   border-radius: 12px;
   background-color: #fffff0;
-  margin-top: 0;
   outline: 4px solid #00274C;
   outline-offset: 4px;
   gap: 16px;
 }
-.flex-item2 img {
-  width: 100%;       /* Forces the SVG to scale nicely to its container */
-  height: auto;      /* Maintains the original aspect ratio */
-  display: block; 
-  margin: 0 auto;/* Removes extra bottom whitespace common with inline images */
-  max-height: 350px; 
+.flex-item2 img,
+.flex-item2 svg {
+  width: 100%;
+  height: auto;
+  max-height: 350px;
+  display: block;
+  object-fit: contain; /* Keeps aspect ratio intact without cropping */
 }
 .flex-container3 {
   display: flex;
