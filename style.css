@@ -1,10 +1,15 @@
+* {
+  box-sizing: border-box;
+}
 .flex-container {
   display: flex;
   flex-direction: column;
   gap: 32px;
-  padding: 24px;
+  padding: 24px 0; /* Changed left/right padding to 0 so items reach the edges */
+  margin: 0 8px 24px 8px; /* Matches header's 8px left/right margin */
   background-color: #fffff0;
 }
+
 
 @media (min-width: 768px) {
   .flex-container {
@@ -27,9 +32,9 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: stretch; /* Makes items match height when side-by-side */
+  align-items: stretch;
   gap: 32px;
-  width: 100%;
+  margin: 0 8px 24px 8px; /* Matches header's 8px left/right margin (removed width: 100%) */
 }
 
 @media (min-width: 768px) {
@@ -116,10 +121,8 @@ p {
   border-radius: 20px;
   outline: 4px solid #00274C;
   outline-offset: 4px;
-  
-  /* Add margin to prevent the 8px outline/offset from overlapping neighbors */
   margin: 8px 8px 24px 8px; 
-}
+} 
 .a {
 color: #0056ac;
 font-family: 'lucida sans',sans-serif;
