@@ -147,6 +147,7 @@ padding: 0;
 
 nav ul {
   display: flex;          /* Aligns list items into a row */
+  flex-direction: row;
   list-style: none;       /* Removes bullet points */
   margin: 0;              /* Removes default outer spacing */
   padding: 0;             /* Removes default inner spacing */
